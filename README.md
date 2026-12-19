@@ -3,7 +3,7 @@
 <h1>0x7C00</h1>
 
 <p>
-  <strong>Full-Stack Developer • AI/ML Engineer • System Builder</strong>
+  <strong>Full-Stack Developer • AI/ML Engineer • System Builder • Game Dev</strong>
 </p>
 
 <p>
