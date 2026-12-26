@@ -1,5 +1,3 @@
-<div align="left">
-
 <h1>0x7C00</h1>
 
 <p>
